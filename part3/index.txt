@@ -1,0 +1,11 @@
+1.The Event Loop is a mechanism that allows Node.js to handle multiple operations asynchronously using a single thread
+
+2.Libuv is a library that provides the Event Loop and handles asynchronous operations like file system and networking
+
+3.Node.js sends async tasks to Libuv or the OS then executes their callbacks when they are finished
+
+4.Call Stack is a Executes functions,event Queue Holds completed async callbacks,event Loop: Moves callbacks from the queue to the stack
+
+5.The thread pool handles heavy tasks like file I/O. Its size can be set using UV_THREADPOOL_SIZE. (سألت chat gpt)
+
+6.Blocking code stops execution until it finishes while non-blocking code runs in the background without stopping the main thread
